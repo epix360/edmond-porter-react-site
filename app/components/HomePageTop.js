@@ -143,7 +143,7 @@ export default function HomePageTop() {
               </div>
               <div className="md:col-span-7">
                 <h2 className="font-headline text-4xl md:text-5xl font-bold text-primary mb-8">{homeBioContent?.teaserHeadline || 'About the Author'}</h2>
-                <p className="text-on-surface-variant text-lg max-w-2xl mb-6" dangerouslySetInnerHTML={{ __html: homeBioContent?.teaserBody || '<p>Edmond A Porter is a contemporary author...</p>' }} />
+                <div className="text-on-surface-variant text-lg max-w-2xl mb-6" dangerouslySetInnerHTML={{ __html: homeBioContent?.teaserBody || '<p>Edmond A Porter is a contemporary author...</p>' }} />
                 <Link href="/about" className="text-secondary font-bold inline-flex items-center group">
                   {homeBioContent?.readMoreLink || 'Read More'} 
                   <span className="material-symbols-outlined ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>

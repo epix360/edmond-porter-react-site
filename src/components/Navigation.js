@@ -64,8 +64,14 @@ const Navigation = () => {
                         <a className="hidden sm:inline-flex bg-primary text-white px-4 sm:px-6 py-2 rounded-lg font-label font-semibold tracking-wide hover:bg-primary/90 transition-all text-sm" href="https://www.amazon.com/stores/Edmond-A-Porter/author/B0FXDLK38Y" target="_blank" rel="noopener noreferrer">
                             Amazon Store
                         </a>
-                        <button className="md:hidden text-primary p-2 z-[10001] relative flex-shrink-0" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
-                            <span className="material-symbols-outlined text-2xl sm:text-3xl">{mobileMenuOpen ? 'close' : 'menu'}</span>
+                        <button
+                            type="button"
+                            aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+                            aria-expanded={mobileMenuOpen}
+                            className="md:hidden text-primary p-2 z-[10001] relative flex-shrink-0"
+                            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                        >
+                            <span className="material-symbols-outlined text-2xl sm:text-3xl" aria-hidden="true">{mobileMenuOpen ? 'close' : 'menu'}</span>
                         </button>
                     </div>
                 </div> 
@@ -74,8 +80,13 @@ const Navigation = () => {
             {/* Mobile Menu Overlay */}
             <div className={`fixed inset-0 bg-black/50 z-[99999] transition-opacity duration-300 md:hidden ${mobileMenuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'}`}>
                 <div className={`fixed top-0 h-full w-80 max-w-[80vw] bg-white shadow-2xl transition-all duration-300 ease-in-out z-[100000] ${mobileMenuOpen ? 'right-0' : 'right-[-100%]'}`}>
-                    <button className="absolute top-4 right-4 text-primary p-2 z-[100001]" onClick={() => setMobileMenuOpen(false)}>
-                        <span className="material-symbols-outlined text-3xl">close</span>
+                    <button
+                        type="button"
+                        aria-label="Close navigation menu"
+                        className="absolute top-4 right-4 text-primary p-2 z-[100001]"
+                        onClick={() => setMobileMenuOpen(false)}
+                    >
+                        <span className="material-symbols-outlined text-3xl" aria-hidden="true">close</span>
                     </button>
                     <div className="flex flex-col p-8 gap-8 text-2xl font-headline text-primary">
                         <Link href="/" onClick={() => { setMobileMenuOpen(false); setActiveAnchor(null); if (pathname === '/') { window.scrollTo({ top: 0, behavior: 'smooth' }); } }} className={pathname === '/' && !activeAnchor ? 'text-secondary' : ''}>Home</Link>
