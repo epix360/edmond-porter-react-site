@@ -21,7 +21,7 @@ The official website for author Edmond A Porter, live at [edmondaporter.com](htt
 │   ├── links/page.js           # Link-in-bio page
 │   ├── sitemap.js              # Auto-generated sitemap
 │   ├── components/             # Page-level UI components
-│   └── utils/                  # Shared utilities (images, markdown, CDN, SEO)
+│   └── utils/                  # Shared utilities (images, markdown, SEO)
 ├── lib/
 │   ├── books.js                # Book data and sort helpers
 │   ├── medium.js               # Medium feed reader
@@ -85,7 +85,7 @@ Page content is stored as JSON in `public/content/` and read at build time by se
 
 ## Deployment
 
-The build outputs a fully static site to `out/`. The `CNAME` file (`edmondaporter.com`) targets GitHub Pages, but any static host works.
+The build outputs a fully static site to `out/`. The `public/CNAME` file (`edmondaporter.com`) targets GitHub Pages, but any static host works.
 
 ## Colors
 
