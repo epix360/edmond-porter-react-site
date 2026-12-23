@@ -51,7 +51,7 @@ export function getResponsiveImage(input) {
     };
   }
 
-  const baseNoExt = filename.replace(/\.webp$/, '');
+  const baseNoExt = filename.replace(/\.(webp|jpe?g|png)$/i, '');
 
   const srcSet = entry.widths
     .map((w) =>

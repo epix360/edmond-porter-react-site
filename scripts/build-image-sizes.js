@@ -34,9 +34,10 @@ const MIN_SOURCE_WIDTH = 320;
 const QUALITY = 80;
 
 const VARIANT_SUFFIX = /@\d+w\.webp$/;
+const SUPPORTED_EXT = /\.(webp|jpe?g|png)$/i;
 
 const isSource = (filename) => {
-  if (!filename.endsWith('.webp')) return false;
+  if (!SUPPORTED_EXT.test(filename)) return false;
   if (VARIANT_SUFFIX.test(filename)) return false;     // skip already-generated variants
   if (filename.includes('_mobile')) return false;       // skip hand-authored mobile crops
   return true;
@@ -76,7 +77,7 @@ const isUpToDate = (variantFile, sourceFile) => {
     // Only generate variants meaningfully smaller than the source.
     // The 1.25x guard avoids producing a 960w variant of a 1000w original.
     const widths = TARGET_WIDTHS.filter((w) => w * 1.25 <= originalWidth);
-    const basename = filename.replace(/\.webp$/, '');
+    const basename = filename.replace(SUPPORTED_EXT, '');
 
     for (const w of widths) {
       const out = variantPath(basename, w);
