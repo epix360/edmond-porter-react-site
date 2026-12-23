@@ -26,9 +26,9 @@ const Footer = () => {
                         <a href="http://www.writerscache.org/" target="_blank" rel="noopener noreferrer">The Writers' Cache</a>
                     </div>
                     <div className="flex items-center space-x-4 opacity-80 hover:opacity-100 duration-300 order-4">
-                        <a className="w-10 h-10 flex items-center justify-center bg-slate-800 rounded-full hover:bg-slate-700 transition-colors" title="Goodreads" href="https://www.goodreads.com/author/show/60996287.Edmond_A_Porter" target="_blank" rel="noopener noreferrer"><span className="material-symbols-outlined text-white text-xl">book_2</span></a>
-                        <Link className="w-10 h-10 flex items-center justify-center bg-slate-800 rounded-full hover:bg-slate-700 transition-colors" title="Links" href="/links"><span className="material-symbols-outlined text-white text-xl">link</span></Link>
-                        <a className="w-10 h-10 flex items-center justify-center bg-slate-800 rounded-full hover:bg-slate-700 transition-colors" title="RSS Feed" href="https://medium.com/feed/@eporter609" target="_blank" rel="noopener noreferrer"><span className="material-symbols-outlined text-white text-xl">rss_feed</span></a>
+                        <a className="w-10 h-10 flex items-center justify-center bg-slate-800 rounded-full hover:bg-slate-700 transition-colors" title="Goodreads" aria-label="Goodreads" href="https://www.goodreads.com/author/show/60996287.Edmond_A_Porter" target="_blank" rel="noopener noreferrer"><span className="material-symbols-outlined text-white text-xl" aria-hidden="true">book_2</span></a>
+                        <Link className="w-10 h-10 flex items-center justify-center bg-slate-800 rounded-full hover:bg-slate-700 transition-colors" title="Links" aria-label="Links" href="/links"><span className="material-symbols-outlined text-white text-xl" aria-hidden="true">link</span></Link>
+                        <a className="w-10 h-10 flex items-center justify-center bg-slate-800 rounded-full hover:bg-slate-700 transition-colors" title="RSS Feed" aria-label="RSS Feed" href="https://medium.com/feed/@eporter609" target="_blank" rel="noopener noreferrer"><span className="material-symbols-outlined text-white text-xl" aria-hidden="true">rss_feed</span></a>
                     </div>
                 </div>
                 <div className="flex flex-col md:flex-row justify-between items-center border-t border-slate-700 pt-3 pb-3">

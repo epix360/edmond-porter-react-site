@@ -3,11 +3,29 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'Links | Edmond A Porter',
+  description: 'Quick links to Edmond A Porter’s books, Amazon author store, Goodreads profile, Medium essays, and official website.',
+  alternates: {
+    canonical: '/links',
+  },
+  openGraph: {
+    title: 'Links | Edmond A Porter',
+    description: 'Quick links to Edmond A Porter’s books, Amazon author store, Goodreads profile, Medium essays, and official website.',
+    url: '/links',
+    siteName: 'Edmond A Porter',
+    type: 'website',
+    images: ['/images/Edmond_Headshot.webp'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Links | Edmond A Porter',
+    description: 'Quick links to Edmond A Porter’s books, Amazon author store, Goodreads profile, and Medium essays.',
+    images: ['/images/Edmond_Headshot.webp'],
+  },
 };
 
 const links = [
   {
-    label: <>Pre-order <i>Turbulent Waters</i></>,
+    label: <>Buy <i>Turbulent Waters</i></>,
     href: 'https://www.amazon.com/Turbulent-Waters-Edmond-Porter-ebook/dp/B0GRLFBQJX',
     external: true,
     accent: true,
@@ -37,7 +55,7 @@ const links = [
     accent: false,
   },
   {
-    label: "The Writer's Cache",
+    label: "The Writers' Cache",
     href: 'http://www.writerscache.org/',
     external: true,
     accent: false,
